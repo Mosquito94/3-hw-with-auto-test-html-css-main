@@ -8,7 +8,7 @@
     outline: 1px solid red; /* чтобы контейнер был виден, в конце можно будет удалить это св-во */
     margin: 0 auto;
     width: 100%;
-    max-width: 1440px;
+    max-width: 1140px;
     /* 📍 Максимальная ширина для контейнера */
 }
 
@@ -137,6 +137,7 @@ select:hover,
 .skills {
     display: flex;
     flex-direction: column;
+    gap: 20px;
     /* 📍 Свойства flexbox для расположения элементов с классом .label */
 }
 
@@ -149,7 +150,6 @@ select:hover,
 .label {
     font-weight: 400;
     font-size: 16px;
-    margin-bottom: 20px;
 }
 
 form {
